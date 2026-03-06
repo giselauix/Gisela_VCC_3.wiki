@@ -1,1 +1,0 @@
-<footer>&copy; 2026 Smart Backpack</footer>
